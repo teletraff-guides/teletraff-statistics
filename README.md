@@ -1,8 +1,8 @@
-# Статистика задач и аккаунтов в TeleGain
+# Статистика задач и аккаунтов в TeleTraff
 
 Статистика показывает агрегаты по задачам, аккаунтам и прокси. Главное в ней — не сами числа, а понимание, откуда они взяты и на какой момент актуальны.
 
-**[Полное руководство →](https://telegain-guides.github.io/modules/statistics/)**  ·  **[Официальная страница модуля →](https://telegain.net/ru/modules/statistics)**
+**[Полное руководство →](https://teletraff-guides.github.io/modules/statistics/)**  ·  **[Официальная страница модуля →](https://teletraff.com/ru/modules/statistics)**
 
 ---
 
@@ -38,17 +38,17 @@
 
 ## Связанные модули
 
-- [Автоматизация](https://github.com/telegain-guides/telegram-automation-telegain)
-- [Менеджер аккаунтов](https://github.com/telegain-guides/telegram-account-manager-telegain)
+- [Автоматизация](https://github.com/teletraff-guides/telegram-automation-teletraff)
+- [Менеджер аккаунтов](https://github.com/teletraff-guides/telegram-account-manager-teletraff)
 
 ## Документация
 
-- [Полное руководство по модулю](https://telegain-guides.github.io/modules/statistics/)
-- [Каталог всех модулей](https://telegain-guides.github.io/modules/)
-- [Диагностика запусков](https://telegain-guides.github.io/troubleshooting/)
-- [Ответственное использование](https://telegain-guides.github.io/responsible-use/)
+- [Полное руководство по модулю](https://teletraff-guides.github.io/modules/statistics/)
+- [Каталог всех модулей](https://teletraff-guides.github.io/modules/)
+- [Диагностика запусков](https://teletraff-guides.github.io/troubleshooting/)
+- [Ответственное использование](https://teletraff-guides.github.io/responsible-use/)
 
 ---
 
-TeleGain — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
+TeleTraff (ТелеТрафф) — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
 и не является официальным продуктом мессенджера. Telegram — товарный знак своего правообладателя.

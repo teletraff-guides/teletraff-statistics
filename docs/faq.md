@@ -9,4 +9,4 @@
 **Можно ли перейти к задаче?**  
 Да, из раздела доступен переход.
 
-Остальные вопросы — в [общем FAQ](https://telegain-guides.github.io/faq/) и [полном руководстве](https://telegain-guides.github.io/modules/statistics/).
+Остальные вопросы — в [общем FAQ](https://teletraff-guides.github.io/faq/) и [полном руководстве](https://teletraff-guides.github.io/modules/statistics/).
